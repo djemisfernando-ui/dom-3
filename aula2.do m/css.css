@@ -1,0 +1,68 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-transform: capitalize;
+}
+body{
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(20deg,black 70%,red 20%);
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+@keyframes bela{
+    0%{
+    transform: rotate(20%);
+    }
+    10%{
+        transition: 4s all;
+    }
+     100%{
+       transition: all ease 4s;
+    }
+}
+.caza{
+    width: 20%;
+    height: 30vh;
+    border: 1px solid red;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    margin-right: 50%;
+    color: #fff;
+    font-size:1rem;
+    
+ 
+    
+}
+button:hover{
+     animation-name: bela;
+     animation-duration: 4s;
+     
+}
+button{
+    width:200px;
+    height: 45px ;
+    background-color:red;
+    color: #fff;
+    border: none;
+     margin-right: 35%;
+     margin-top: 2%;
+}
+.segundo{
+    width: 20%;
+    height: 30vh;
+    border: 1px solid red;
+    align-items: center;
+    justify-content: center;
+    margin-right: 50%;
+    color: #fff;
+ 
+    
+}
